@@ -1,63 +1,67 @@
-# Style Reference: "The AI Cheese Pie" Style (AI 芝士派)
+# Style Reference: "小N博士" Style
 
-Based on the "OpenAI Codex Desktop" announcement.
+基于两性科普赛道头部账号（如"傻姑娘"等）的爆款逻辑拆解。
 
-## 1. Structure Breakdown
+## 1. 情绪曲线驱动结构
 
-The script follows a highly effective "Hook -> Value -> Proof -> Expansion -> CTA" structure:
+与科技类口播"信息密度优先"不同，两性科普赛道的核心是**情绪曲线**。观众是被"感受"带着走的，而不是被"知识点"带着走。
 
-1.  **The Hook (Golden 3 Seconds)**:
-    *   **Technique**: "Big News" + "Free" + "FOMO" (Fear Of Missing Out).
-    *   **Example**: "OpenAI 这次真的大放血！... 宣布限时免费！... 免费白嫖 GPT-5.2..."
-    *   **Key Elements**: Brand name, emotional trigger ("大放血"), clear benefit ("限时免费", "白嫖").
+### 傻姑娘式爆款逻辑拆解
 
-2.  **Reframing / Value Proposition**:
-    *   **Technique**: Redefine the tool for the *user's* life, not just its technical function.
-    *   **Example**: "它可不简单是一个代码工具，它是你的24小时全自动数字助理。"
-    *   **Key Elements**: Contrast ("不简单是... 而是..."), relatable use cases ("写日报", "拉取资讯").
+1.  **Hook（钩子）— 制造认知缺口**
+    *   不直接说主题，而是抛出一个"场景"或"问题"
+    *   让观众先产生"这说的是不是我"的反应
+    *   例："你有没有发现，越是在意一个人，你就越容易在他面前变得不像自己？"
 
-3.  **Low Barrier to Entry (The "Skill" Concept)**:
-    *   **Technique**: Analogy to familiar concepts (App Store) to reduce friction.
-    *   **Example**: "像逛 App Store 一样点击安装... '帮我装个处理 PDF 的skill'。"
-    *   **Key Elements**: "No command line", "Lazy friendly", natural language interaction.
+2.  **Pain（痛点）— 具象化描述**
+    *   不说"很多人都有这个问题"，而是描述一个具体的微场景
+    *   用第二人称"你"拉近距离
+    *   例："你精心准备了一顿晚餐，他回来只说了句'哦'，然后就去打游戏了。你站在厨房，突然觉得特别委屈。"
 
-4.  **Target Audience Address (Non-Tech Focus)**:
-    *   **Technique**: Directly addressing the "fear" of coding and the specific audience ("Liberal Arts students/文科生").
-    *   **Example**: "专为非技术党设计的 GUI 界面... 让普通人头皮发麻的黑底白字..."
-    *   **Key Elements**: Empathy, visual contrast (GUI vs Command Line).
+3.  **Twist（反转）— 专业解释 + 生活化比喻**
+    *   给出一个"跟你以为的不一样"的解释
+    *   用比喻降低理解门槛
+    *   例："这在心理学里叫'情感忽视'，不是他不爱你，而是他的情感感知力，可能就像色盲看颜色一样——不是不想看到，是真的看不到。"
 
-5.  **Advanced Feature as Metaphor ("Work Tree")**:
-    *   **Technique**: Simplifying a complex feature ("Work Tree" / isolation) using a sci-fi/pop culture metaphor.
-    *   **Example**: "平行宇宙... 互相隔离、互不干扰。"
-    *   **Key Elements**: "Clones" (分身), "Parallel Universe" (平行宇宙).
+4.  **Solution（方案）— 具体到句子级别**
+    *   不能只说"要好好沟通"，必须给出具体的话术模板
+    *   例："下次你可以试着说：'你刚才那个反应让我有点难过，不是怪你，就是想让你知道我的感受。'"
 
-6.  **Urgency & Call to Action (CTA)**:
-    *   **Technique**: Reiterate scarcity and broad appeal.
-    *   **Example**: "限时免费阶段... 不管你是不是程序员... 强烈建议下载。"
+5.  **Warm End（收尾）— 价值升华 + 情感连接**
+    *   让观众从"学到了"升级到"被理解了"
+    *   例："好的关系不是没有摩擦，而是摩擦之后，你们都愿意为对方调整一点点。"
 
-7.  **Standard Outro**:
-    *   **Example**: "我是 AI 芝士派，关注我，带你挖掘更多好用的 AI 工具，下期见！"
+## 2. 语言风格特征
 
-## 2. Tone & Voice Characteristics
+*   **温暖但不鸡汤**：有温度，但每个观点都有依据支撑
+*   **专业但不说教**：引用研究时自然带出，不像论文答辩
+*   **坦诚但不擦边**：面对敏感话题正面回应，但措辞得体
+*   **口语化但有质感**：不是"姐妹们"的闺蜜腔，而是"学医的朋友认真跟你聊"的感觉
+*   **善用"反常识"**：打破用户的固有认知，制造"原来如此"的惊喜
 
-*   **Enthusiastic & High Energy**: Uses strong emotional words ("大放血", "杀疯了", "头皮发麻").
-*   **Colloquial & Internet Slang**: Uses terms like "白嫖" (free ride/get for free), "文科生" (liberal arts students/non-techies), "小白" (newbie implied).
-*   **Empathetic**: Understands user pain points (fear of coding, boring repetitive tasks).
-*   **Authoritative yet Accessible**: "Not just a code tool" (Authority) -> "Like an App Store" (Accessibility).
-*   **Visual**: Uses descriptive language that creates images ("Black background white text", "Parallel universe").
+## 3. 与科技类口播的关键差异
 
-## 3. Formatting For Script
+| 维度 | 科技口播（AI芝士派） | 两性科普（小N博士） |
+| :--- | :--- | :--- |
+| 驱动力 | 信息密度 | 情绪曲线 |
+| 开头策略 | "大新闻发生了" | "你有没有经历过……" |
+| 核心价值 | 工具/效率 | 认知/关系改善 |
+| 说服方式 | 功能演示 | 场景共鸣 + 专业解释 |
+| 结尾感觉 | "赶紧去试" | "被理解了" |
+| 语气温度 | 高能量、兴奋 | 温暖、坦诚 |
 
-*   Short paragraphs.
-*   Clear emphasis (bolding or framing).
-*   Direct address ("You", "Your").
+## 4. 参考文案示例
 
-## 4. Reference Text
-
-> OpenAI 这次真的大放血！Codex 桌面版 App 刚刚发布，并且宣布限时免费！这段时间，你可以免费白嫖 GPT-5.2 等最新模型
-> 它可不简单是一个代码工具，它是你的24小时全自动数字助理。以前每天重复的琐事，现在统统交给它。 比如写日报、整理文档，或者每天早上自动去全网拉取最新的 AI 资讯并总结给你。
-> 它内置了海量的 Skills。 你完全不需要懂什么命令行，可以像逛 App Store 一样点击安装，甚至更懒一点“帮我装个处理 PDF 的skill”。它就能听懂并自动搞定。
-> 专为非技术党设计的 GUI 界面 这一点对文科生太友好了，终于告别了那个让普通人头皮发麻的黑底白字命令行窗口。全图形化操作，消除了对代码的恐惧感。
-> 而且，它引入了一个很高级的“工作树”概念。 简单说，就是你可以同时开好几个“分身”：一个帮你改代码，一个帮你查资料。它们在各自的“平行宇宙”里干活，互相隔离、互不干扰。
-> 现在是限时免费阶段，不管你是不是程序员，我都强烈建议你下载试一试。
-> 我是 AI 芝士派，关注我，带你挖掘更多好用的 AI 工具，下期见！
+> 你有没有发现，有些人一吵架就喜欢说"随便你"？
+>
+> 你明明想好好解决问题，结果对方来一句"随便你""都行""你说了算"。表面上是让步，实际上你心里比吵架还难受。因为你知道，问题根本没解决，他只是不想谈了。
+>
+> 其实这种行为，在心理学里叫"石墙反应"。就是当一个人感到情绪过载的时候，大脑会启动一种"自我保护机制"——关机。就像电脑卡死了自动重启一样，他不是不在乎，是他的情绪CPU处理不过来了。
+>
+> 研究发现，男性出现石墙反应的概率是女性的将近3倍。这不是因为他们天生冷漠，而是从小被教育"男孩子不要哭"，久而久之，他们处理情绪的能力确实会弱一些。
+>
+> 那怎么办呢？首先，当对方说"随便你"的时候，先别急着追。给他10到15分钟的冷静时间。然后用这个句式重新开启对话："刚才我们都有点激动，我不是想吵架，我只是想让你知道我的感受。"
+>
+> 好的沟通不是要赢，而是让对方知道——你愿意听，我也愿意说。
+>
+> 我是小N博士，关注我，用科学聊两性，我们下期见。
